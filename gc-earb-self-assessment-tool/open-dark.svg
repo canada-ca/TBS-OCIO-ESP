@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="48" viewBox="0 0 236 48" role="img" aria-label="Open the tool">
+  <rect x="0.75" y="0.75" width="234.5" height="46.5" rx="10" fill="#7fc3cf" stroke="#a8dbe4" stroke-width="1.5"/>
+  <text x="96" y="30" text-anchor="middle" fill="#10272d" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="600" letter-spacing="0.2">Open the tool</text>
+  <g stroke="#10272d" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M176 24h22"/>
+    <path d="M190 17l7 7-7 7"/>
+  </g>
+</svg>

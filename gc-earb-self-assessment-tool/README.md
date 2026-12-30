@@ -1,6 +1,11 @@
 # GC EARB self-assessment tool
 
-https://canada-ca.github.io/TBS-OCIO-ESP/gc-earb-self-assessment-tool/
+<a href="https://canada-ca.github.io/TBS-OCIO-ESP/gc-earb-self-assessment-tool/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="open-dark.svg">
+    <img src="open-light.svg" alt="Open the tool" height="48">
+  </picture>
+</a>
 
 Departments bring a submission to GC EARB as a PowerPoint deck built from the
 presenter template. We built it for two reasons:
